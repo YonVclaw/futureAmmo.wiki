@@ -2,6 +2,8 @@
 
 FA gives a layered counter-drone doctrine: hard-kill PAB airburst rounds and anti-drone shot, plus soft-kill EW from the 40 mm Mk380 block.
 
+Rounds marked **[needs …]** only work when that optional mod or CDLC is loaded; see [Optional Mods](Optional-Mods).
+
 ## PAB and anti-drone shot
 
 PAB rounds burst near drones by script (see [Mechanics](Mechanics)); they ignore manned aircraft and fly as ball if the script is not loaded. AD shot rounds are config-only pellet spreads. Radii are before the [CBA multipliers](CBA-Settings).
@@ -14,15 +16,15 @@ PAB rounds burst near drones by script (see [Mechanics](Mechanics)); they ignore
 | Mk367 PAB | 6.5 caseless | Proximity airburst | 1.75 / 1.25 | 0.25 | 600 |
 | Mk373 PAB | .338 LM | Precision proximity airburst | 2.25 / 1.5 | 0.25 | 1500 |
 | Mk366 PAB | 12.7x99 | Heavy proximity airburst | 2.5 / 1.75 | 0.25 | 1500 |
-| Mk363 PAB-S | 12 ga | Proximity airburst slug | 2.25 / 1.5 | 0.25 | 150 |
+| Mk363 PAB-S [needs LOT or rearma] | 12 ga | Proximity airburst slug | 2.25 / 1.5 | 0.25 | 150 |
 | Mk364 PAB | 40 mm UGL | Programmable airburst + HE on impact | 6 / 4.5 | 0.5 | 400 |
 | DBJ-25 PAB | 6.2x40 | Proximity airburst | PAB script | | |
-| 7N62 / 7N42 HEAB | 14.5x114 / 12.7x108 | Proximity airburst | PAB script | | |
+| 7N62 / 7N42 HEAB [7N62 needs a 14.5x114 weapon mod] | 14.5x114 / 12.7x108 | Proximity airburst | PAB script | | |
 | Mk368K AD | 5.56 | 8 pellets, 100 m pattern | Config only | 4.5 per pellet | |
 | Mk368L AD | 5.56 | 5 pellets, 200 m pattern | Config only | 6 per pellet | |
 | Mk369K AD | 7.62 | 12 pellets, 150 m pattern | Config only | 4.5 per pellet | |
 | Mk369L AD | 7.62 | 10 pellets, 250 m pattern | Config only | 5.5 per pellet | |
-| Mk360 AD | 12 ga | Dense spread | Config only | 6 per pellet | |
+| Mk360 AD [needs LOT or rearma] | 12 ga | Dense spread | Config only | 6 per pellet | |
 | Mk389 TBK | 40 mm | 18 tungsten pellets | Config only | 11 per pellet | |
 
 Rifle PAB radii were halved twice in 2026-08 so a bullet-sized frag sleeve reaches about half a metre. The Mk364 keeps the large envelope as the dedicated C-UAS payload.

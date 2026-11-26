@@ -2,6 +2,8 @@
 
 Every FA small-arms round with its config stats. MV is short / standard / long barrel. Unless noted, rifle rounds come in seven tracer variants (red, yellow, green, white, blue, orange, IR) on every compatible magazine body. PAB and anti-drone shot rounds are on [Counter-UAS and 40mm](Counter-UAS-and-40mm).
 
+Rounds marked **[needs …]** only work when that optional mod or CDLC is loaded; see [Optional Mods](Optional-Mods).
+
 ## 5.56x45 (NATO carbine)
 
 | Round | Type | Year / pressure | Mass (g) | MV (m/s) | Hit | Pen | Notes |
@@ -61,8 +63,8 @@ Subsonic loads are capped under Mach 1 and gain only through mass and tungsten.
 
 | Round | Caliber | Type | Mass (g) | MV (m/s) | Hit | Pen | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mk248 Mod 2 | 7.62x67 (.300 WM) | 220 gr hybrid + tungsten | 14.26 | 850 / 890 / 900 | 13 | 3.6 | Extreme long range |
-| Mk248 LV | 7.62x67 (.300 WM) | 190 gr light, flat | 12.31 | 910 / 950 / 965 | 12 | 3.2 | |
+| Mk248 Mod 2 [needs SPS] | 7.62x67 (.300 WM) | 220 gr hybrid + tungsten | 14.26 | 850 / 890 / 900 | 13 | 3.6 | Extreme long range |
+| Mk248 LV [needs SPS] | 7.62x67 (.300 WM) | 190 gr light, flat | 12.31 | 910 / 950 / 965 | 12 | 3.2 | |
 | Mk371 LRP 250 gr | .338 LM | Precision | 16.2 | 875 / 895 / 905 | 22 | 3.6 | AWM / AXMC / core mags |
 | Mk371 LRP 285 gr | .338 LM | Precision | 18.47 | 840 / 862 / 870 | 24 | 3.8 | |
 | Mk371 LRP 300 gr | .338 LM | Precision | 19.44 | 805 / 825 / 830 | 25 | 4.0 | |
@@ -71,17 +73,17 @@ Subsonic loads are capped under Mach 1 and gain only through mass and tungsten.
 | Mk241 ELR | .408 | Heavy, high BC | 27.15 | 870 / 895 / 905 | 32 | 4.0 | Extreme long range |
 | Mk242 HV | .408 | Light, fast, flat | 19.76 | 975 / 1005 / 1015 | 28 | 3.8 | |
 | Mk243 AP | .408 | Tungsten penetrator | 20.99 | 945 / 970 / 980 | 30 | 6.0 | Anti-materiel |
-| Mk258 LRP | 12.7x99 | Match precision | 48.6 | 820 / 850 / 860 | 42 | 5.5 | AS50 |
-| Mk211 Mod 0 | 12.7x99 | Raufoss-type HEIAP | 43.48 | 850 / 880 / 890 | 48 | 8.0 | AS50 |
+| Mk258 LRP [needs Aegis or JCA for rifle mags] | 12.7x99 | Match precision | 48.6 | 820 / 850 / 860 | 42 | 5.5 | AS50 |
+| Mk211 Mod 0 [needs Aegis or JCA for rifle mags] | 12.7x99 | Raufoss-type HEIAP | 43.48 | 850 / 880 / 890 | 48 | 8.0 | AS50 |
 | Mk421 SUB-AP | .45 ACP | Subsonic tungsten AP | 15.03 | 255 / 280 / 290 | 12 | 1.4 | 2038 |
 
 ## East, CSAT and AAF rifle
 
 | Round | Caliber | Type | Year | Mass (g) | MV (m/s) | Hit | Pen | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7N44 HP | 5.45x39 | Hollow point | | 3.63 | 850 / 905 / 925 | 10 | 2.3 | AKS-74U and rearma AK35 |
-| 7N48 CT | 5.45x39 | Cased-telescoped | | 3.69 | 875 / 930 / 950 | 10 | 2.6 | |
-| 7U5 SubAP | 5.45x39 | Subsonic AP | | 5.51 | 295 / 300 / 303 | 8 | 1.6 | |
+| 7N44 HP [needs Aegis, E22, MCC or rearma] | 5.45x39 | Hollow point | | 3.63 | 850 / 905 / 925 | 10 | 2.3 | Aegis AK-74, E22 AK-12, MCC AKs, rearma AK35 |
+| 7N48 CT [needs Aegis, E22, MCC or rearma] | 5.45x39 | Cased-telescoped | | 3.69 | 875 / 930 / 950 | 10 | 2.6 | |
+| 7U5 SubAP [needs Aegis, E22, MCC or rearma] | 5.45x39 | Subsonic AP | | 5.51 | 295 / 300 / 303 | 8 | 1.6 | |
 | Ball HV | 5.8x42 | High-velocity ball reference | | 4.15 | 895 / 925 / 940 / 960 | 11 | 2.2 | CSAT / PLA |
 | DBP-39 CT | 5.8x42 | Cased-telescoped tungsten | 2040 | 4.2 | 905 / 935 / 950 / 970 | 11 | 2.4 | |
 | DBP-40 AP | 5.8x42 | Tungsten AP | 2040 | 4.4 | 870 / 900 / 915 / 935 | 10 | 2.7 | |
@@ -110,18 +112,18 @@ These join each caliber's CBA magazine well, so they feed any mod's weapon in th
 
 | Round | Caliber | Type | Mass (g) | MV (m/s) | Hit | Pen | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7U15 | 9x39 | Subsonic tungsten AP (SP-6 successor) | 16.2 | 295 | 14 | 4.0 | VSS / AS Val, 20 rnd |
-| 7U16 | 9x39 | Subsonic hollow point (SP-5 successor) | 16.0 | 295 | 16 | 2.0 | Drops fast past 300 m |
-| Mk430 AP | 5.7x28 | Tungsten penetrator (SS190 successor) | 2.02 | 715 | 8 | 3.0 | P90 / Five-seveN, 20 / 50 rnd |
-| Mk431 SUB | 5.7x28 | Subsonic suppressed | 3.6 | 305 | 9 | 1.0 | |
-| 7N60 AP-T | 14.5x114 | Tungsten AP-tracer (BS-41 successor) | 60.0 | 1005 | 45 | 12.0 | Shreds light vehicles |
-| 7N61 HEIAP | 14.5x114 | HE incendiary AP | 59.0 | 1000 | 42 | 9.0 | 6 splash, 1 m radius |
-| 7N62 HEAB | 14.5x114 | Proximity airburst, C-UAS | 58.0 | 1000 | 35 | 5.0 | PAB script |
-| Mk334 TC | 6.8x43 SPC | Brass, tungsten-core ball, 58 kpsi | 7.1 | 755 / 800 / 815 | 12 | 3.2 | MCC carbine |
-| Mk333 LR | 6x38 ARC | Hybrid case, tungsten EPR, 58 kpsi | 7.0 | 770 / 805 / 825 | 11 | 3.0 | MCC DMR |
-| XM895 CTEP | 6x38 ARC | Cased-telescoped, 85 kpsi | 7.1 | 830 / 870 / 890 | 12 | 3.6 | MCC DMR |
-| Mk331 EPR | 6.5x43 | Steel two-piece case, 70 kpsi | 7.5 | 835 / 860 / 895 | 12 | 3.2 | MCC rifle / LMG |
-| XM894 CTEP | 6.5x43 | Cased-telescoped, 85 kpsi | 7.8 | 870 / 900 / 935 | 13 | 3.7 | MCC rifle / LMG |
+| 7U15 [needs a 9x39 weapon mod] | 9x39 | Subsonic tungsten AP (SP-6 successor) | 16.2 | 295 | 14 | 4.0 | VSS / AS Val, 20 rnd |
+| 7U16 [needs a 9x39 weapon mod] | 9x39 | Subsonic hollow point (SP-5 successor) | 16.0 | 295 | 16 | 2.0 | Drops fast past 300 m |
+| Mk430 AP [needs a 5.7x28 weapon mod, e.g. MPP] | 5.7x28 | Tungsten penetrator (SS190 successor) | 2.02 | 715 | 8 | 3.0 | P90 / Five-seveN, 20 / 50 rnd |
+| Mk431 SUB [needs a 5.7x28 weapon mod, e.g. MPP] | 5.7x28 | Subsonic suppressed | 3.6 | 305 | 9 | 1.0 | |
+| 7N60 AP-T [needs a 14.5x114 weapon mod] | 14.5x114 | Tungsten AP-tracer (BS-41 successor) | 60.0 | 1005 | 45 | 12.0 | Shreds light vehicles |
+| 7N61 HEIAP [needs a 14.5x114 weapon mod] | 14.5x114 | HE incendiary AP | 59.0 | 1000 | 42 | 9.0 | 6 splash, 1 m radius |
+| 7N62 HEAB [needs a 14.5x114 weapon mod] | 14.5x114 | Proximity airburst, C-UAS | 58.0 | 1000 | 35 | 5.0 | PAB script |
+| Mk334 TC [needs MCC] | 6.8x43 SPC | Brass, tungsten-core ball, 58 kpsi | 7.1 | 755 / 800 / 815 | 12 | 3.2 | MCC carbine |
+| Mk333 LR [needs MCC] | 6x38 ARC | Hybrid case, tungsten EPR, 58 kpsi | 7.0 | 770 / 805 / 825 | 11 | 3.0 | MCC DMR |
+| XM895 CTEP [needs MCC] | 6x38 ARC | Cased-telescoped, 85 kpsi | 7.1 | 830 / 870 / 890 | 12 | 3.6 | MCC DMR |
+| Mk331 EPR [needs MCC] | 6.5x43 | Steel two-piece case, 70 kpsi | 7.5 | 835 / 860 / 895 | 12 | 3.2 | MCC rifle / LMG |
+| XM894 CTEP [needs MCC] | 6.5x43 | Cased-telescoped, 85 kpsi | 7.8 | 870 / 900 / 935 | 13 | 3.7 | MCC rifle / LMG |
 
 Note: "Mk331" names both the 6.5 caseless AP and the 6.5x43 EPR.
 
@@ -129,24 +131,24 @@ Note: "Mk331" names both the 6.5 caseless AP and the 6.5x43 EPR.
 
 | Round | Caliber | Type | Mass (g) | MV (m/s) | Hit | Pen | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7N52 Molot | 12.7x55 | Heavy AP | 20.0 | 430 | 22 | 3.5 | ASh-12 via CBA well |
-| 7U13 Molot-S | 12.7x55 | Subsonic AP, suppressed | 22.0 | 290 | 26 | 2.8 | |
-| 7U14 Uragan | 12.7x55 | Subsonic expanding | 33.0 | 290 | 35 | 1.6 | |
-| Mk422 AP | 9x19 | Tungsten +P | 5.4 | 400 | 8 | 1.8 | |
-| RC40 HE-P | 40 mm | HE point detonation | | | | | 22 splash, 8 m |
-| RC40 DP | 40 mm | HE + shaped charge | | | 60 | 3.3 | 14 splash, 5 m |
-| RC40 MS | 40 mm | Multispectral smoke | | | | | Visual + thermal |
-| RC40 AD | 40 mm | Anti-drone proximity airburst | | | | | 18 splash, 6 m, PAB script |
+| 7N52 Molot [needs Reaction Forces CDLC] | 12.7x55 | Heavy AP | 20.0 | 430 | 22 | 3.5 | ASh-12 via CBA well |
+| 7U13 Molot-S [needs Reaction Forces CDLC] | 12.7x55 | Subsonic AP, suppressed | 22.0 | 290 | 26 | 2.8 | |
+| 7U14 Uragan [needs Reaction Forces CDLC] | 12.7x55 | Subsonic expanding | 33.0 | 290 | 35 | 1.6 | |
+| Mk422 AP [needs Reaction Forces, MPP or rearma] | 9x19 | Tungsten +P | 5.4 | 400 | 8 | 1.8 | |
+| RC40 HE-P [needs Reaction Forces CDLC] | 40 mm | HE point detonation | | | | | 22 splash, 8 m |
+| RC40 DP [needs Reaction Forces CDLC] | 40 mm | HE + shaped charge | | | 60 | 3.3 | 14 splash, 5 m |
+| RC40 MS [needs Reaction Forces CDLC] | 40 mm | Multispectral smoke | | | | | Visual + thermal |
+| RC40 AD [needs Reaction Forces CDLC] | 40 mm | Anti-drone proximity airburst | | | | | 18 splash, 6 m, PAB script |
 
 ## 12 gauge
 
 | Round | Type | Pellets / projectile | MV (m/s) | Hit | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Mk350 TBS | Tungsten buckshot | Pellets, 3.0° cone | 400 | 8 per pellet | |
-| Mk351 FLE | Tungsten flechette | Darts, 1.3° cone | 450 | 5 per dart | Tight pattern, pen 1.6 |
-| Mk352 APS | Tungsten AP slug | Slug | 450 | 30 | Pen 2.2 |
-| Mk353 BRC | Frangible breaching | Slug | 320 | 35 | Opens doors at impact (script) |
-| Mk360 AD | Anti-drone shot | Pellets, 2.2° cone | 410 | 6 per pellet | Config only |
-| Mk363 PAB-S | Proximity airburst slug | Slug | 430 | 4 + 1.6 m splash | PAB script |
+| Mk350 TBS [needs LOT or rearma] | Tungsten buckshot | Pellets, 3.0° cone | 400 | 8 per pellet | |
+| Mk351 FLE [needs LOT or rearma] | Tungsten flechette | Darts, 1.3° cone | 450 | 5 per dart | Tight pattern, pen 1.6 |
+| Mk352 APS [needs LOT or rearma] | Tungsten AP slug | Slug | 450 | 30 | Pen 2.2 |
+| Mk353 BRC [needs LOT or rearma] | Frangible breaching | Slug | 320 | 35 | Opens doors at impact (script) |
+| Mk360 AD [needs LOT or rearma] | Anti-drone shot | Pellets, 2.2° cone | 410 | 6 per pellet | Config only |
+| Mk363 PAB-S [needs LOT or rearma] | Proximity airburst slug | Slug | 430 | 4 + 1.6 m splash | PAB script |
 | No.0 to No.4 Buck | Buckshot | 9 to 27 pellets, 8.4 to 6.1 mm | | | |
 | No.4 Bird | Birdshot | Fine pellets | | | |

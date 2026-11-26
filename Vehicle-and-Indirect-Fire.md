@@ -2,6 +2,8 @@
 
 Crewed-platform ammo, picked from the turret ammo menu. Airburst natures use the scripted vehicle fuze (see [Mechanics](Mechanics)); point rounds just fire. Values marked CALIBRATE in config are interim anchors.
 
+Rounds marked **[needs …]** only work when that optional mod or CDLC is loaded; see [Optional Mods](Optional-Mods).
+
 ## Autocannon (30 / 35 / 50 mm)
 
 | Round | Type | Hit | Pen | Splash (dmg / m) | Speed (m/s) | Fuze trigger / lethal (m) | Notes |
@@ -21,9 +23,9 @@ Fuze radii are scaled by the C-UAS ceiling (default 1.40) and the faction fracti
 
 | Round | Type | Hit | Pen | Splash (dmg / m) | Speed (m/s) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| XM1155 APFSDS-T | 105 mm long rod | 700 | 22 | 8 / 2 | 1600 | Light tank / MGS |
-| XM1160 HEAT-MP-T | 105 mm multipurpose | 500 | 14 | 45 / 12 | 1000 | Scripted airburst |
-| XM1162 HE-OB | 105 mm HE airburst | 260 | 6 | 55 / 20 | 1000 | Scripted airburst |
+| XM1155 APFSDS-T [needs VVE] | 105 mm long rod | 700 | 22 | 8 / 2 | 1600 | Light tank / MGS |
+| XM1160 HEAT-MP-T [needs VVE] | 105 mm multipurpose | 500 | 14 | 45 / 12 | 1000 | Scripted airburst |
+| XM1162 HE-OB [needs VVE] | 105 mm HE airburst | 260 | 6 | 55 / 20 | 1000 | Scripted airburst |
 | 120mm APFSDS-T | Tungsten long rod | 1600 | 19.5 | | 1870 | 2033; Red variant 18.4 |
 | 120mm AMP | Programmable multipurpose: point / delay / airburst | 400 | | 100 / 10 | 1288 | Headline round |
 | 120mm HEAT-MP | Shaped charge, point / delay | 380 | | 87.5 / 7.5 | 1288 | No airburst |
@@ -58,12 +60,12 @@ Natures carry a per-side name for the same round: NATO / CSAT / AAF. Use the art
 | M-TB / Type 82TB / AF-82T | 82 mm | Thermobaric | 130 / 30 | Ballistic |
 | M-SMK MS / Type 82D / AF-82S | 82 mm | Multispectral smoke | | Ballistic |
 | M853 IR | 82 mm | IR illumination (NVG) | | Ballistic |
-| XM1113-P / Type 120-GN / AF-120P | 120 mm mortar (rf) | GPS precision | | Grid |
-| M-LGM120 / Type 120G Gran / AF-120L | 120 mm | Laser homing | | Laser spot |
-| M-STRIX 120 / Type 120K / AF-120K | 120 mm | Top-attack AT | 30 / 6 + penetrator | Armor under apex |
-| M934E1 HE-ER / Type 120-1 / AF-120E | 120 mm | Extended-range HE | 130 / 30 | Ballistic |
-| M-TB 120 / Type 120TB / AF-120T | 120 mm | Thermobaric | 150 / 40 | Ballistic |
-| M-SMK 120, RAAM-P, RAAM-AT, M-SFM | 120 mm | Smoke, AP / AT mines, sensor-fuzed | | Ballistic |
+| XM1113-P / Type 120-GN / AF-120P [needs Reaction Forces CDLC] | 120 mm mortar (rf) | GPS precision | | Grid |
+| M-LGM120 / Type 120G Gran / AF-120L [needs Reaction Forces CDLC] | 120 mm | Laser homing | | Laser spot |
+| M-STRIX 120 / Type 120K / AF-120K [needs Reaction Forces CDLC] | 120 mm | Top-attack AT | 30 / 6 + penetrator | Armor under apex |
+| M934E1 HE-ER / Type 120-1 / AF-120E [needs Reaction Forces CDLC] | 120 mm | Extended-range HE | 130 / 30 | Ballistic |
+| M-TB 120 / Type 120TB / AF-120T [needs Reaction Forces CDLC] | 120 mm | Thermobaric | 150 / 40 | Ballistic |
+| M-SMK 120, RAAM-P, RAAM-AT, M-SFM [needs Reaction Forces CDLC] | 120 mm | Smoke, AP / AT mines, sensor-fuzed | | Ballistic |
 | M795E1 HE-ER | 155 mm SPG | Extended-range prefrag HE | 200 / 40 | Ballistic |
 | M982E1 Excalibur | 155 mm | GPS precision | | Grid |
 | M-CLGP / Krasnopol | 155 mm | Laser-guided | | Laser spot |

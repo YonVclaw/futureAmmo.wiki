@@ -2,6 +2,8 @@
 
 Launchers are tiered **RPG-7 < RPG-32 < Vorona < MAAWS**; the JCA Mk153 sits at MAAWS tier with an anti-structure focus. Vanilla rounds stay untouched; FA rounds sit beside them.
 
+Rounds marked **[needs …]** only work when that optional mod or CDLC is loaded; see [Optional Mods](Optional-Mods).
+
 | Round | Launcher | Role | Guidance | Penetration (RHA) | Range |
 | --- | --- | --- | --- | --- | --- |
 | HEAT 758 TT | MAAWS Mk4 (84 mm) | Primary AT, top-attack, tandem | Fire-and-forget (Direct / TopDown), needs lock | ~850 mm | 1200 m |
@@ -12,13 +14,13 @@ Launchers are tiered **RPG-7 < RPG-32 < Vorona < MAAWS**; the JCA Mk153 sits at 
 | ADM 486 CAN | MAAWS | C-UAS, close swarm | Tungsten flechette canister | | 150 m |
 | ADM 487 SEEK | MAAWS | C-UAS fire-and-forget | IR seeker, needs lock | | 1000 m |
 | AAM 517 SR | MAAWS | VSHORAD vs helos, low/slow air | IR lock-on | | 1750 m |
-| Mk6 Mod 2 HEAA-T | Mk153 SMAW (83 mm) | Tandem anti-armor, defeats ERA | Unguided | ~720 mm | 500 m |
-| Mk3 Mod 2 HEDP-P | Mk153 | HE + shaped, dual purpose | Programmable airburst (Mk364 dial) | ~270 mm | 500 m |
-| Mk80 Mod 1 NE | Mk153 | Thermobaric bunker / room clearer | Unguided | | 400 m |
-| Mk7 CS | Mk153 | Tandem HEAT, confined-space | Unguided | ~600 mm | 300 m |
-| Mk85 FTG | Mk153 | Follow-through grenade: breaches, then detonates inside | Unguided | | 250 m |
-| Mk22 GS | Mk153 | Guided tandem dual purpose | Manual / SACLOS to the PWS crosshair | ~675 mm | 800 m |
-| Mk18 ADM | Mk153 | C-UAS prefragmented proximity | Proximity fuze | | 500 m |
+| Mk6 Mod 2 HEAA-T [needs JCA Mk153] | Mk153 SMAW (83 mm) | Tandem anti-armor, defeats ERA | Unguided | ~720 mm | 500 m |
+| Mk3 Mod 2 HEDP-P [needs JCA Mk153] | Mk153 | HE + shaped, dual purpose | Programmable airburst (Mk364 dial) | ~270 mm | 500 m |
+| Mk80 Mod 1 NE [needs JCA Mk153] | Mk153 | Thermobaric bunker / room clearer | Unguided | | 400 m |
+| Mk7 CS [needs JCA Mk153] | Mk153 | Tandem HEAT, confined-space | Unguided | ~600 mm | 300 m |
+| Mk85 FTG [needs JCA Mk153] | Mk153 | Follow-through grenade: breaches, then detonates inside | Unguided | | 250 m |
+| Mk22 GS [needs JCA Mk153] | Mk153 | Guided tandem dual purpose | Manual / SACLOS to the PWS crosshair | ~675 mm | 800 m |
+| Mk18 ADM [needs JCA Mk153] | Mk153 | C-UAS prefragmented proximity | Proximity fuze | | 500 m |
 | 9M135M Grom | Vorona | Tandem AT | SACLOS | ~800 mm | 1800 m |
 | 9M135F-2 Oskol | Vorona | Thermobaric + prefrag | SACLOS, programmable airburst | | 1600 m |
 | 9M135PVO Osa | Vorona | Helos, low/slow air, drones | IR lock-on with lock tone | | 1200 m |
