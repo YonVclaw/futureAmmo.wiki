@@ -37,11 +37,11 @@ All six are inert carriers fired from any UGL. Each pops a HuntIR-style chute at
 
 | Round | Effect | Notes |
 | --- | --- | --- |
-| Mk380 NR-P | Network relay; extends the squad data-link | Deeper with ACRE2 / TFAR |
+| Mk380 NR-P | Network relay; extends the squad data-link | Radio integration not yet wired ([Optional Mods](Optional-Mods)) |
 | Mk383 EMP-M | Soft-kill EW burst: downs drones, whites out optics, jams comms | Pairs with PAB hard-kill |
 | Mk384 M-SMK | Multispectral (visual + thermal) smoke | |
 | Mk385 DCOY | IR / RF decoy that baits loitering munitions | |
 | Mk386 UGS | Unattended ground sensor; persistent contact picket | |
-| Mk388 JAM | Area comms / GNSS jammer; denies enemy drones in a bubble | Deeper with Drongo EW |
+| Mk388 JAM | Area jammer; disables enemy drone AI in a bubble | Radio / EW integration not yet wired ([Optional Mods](Optional-Mods)) |
 
 **How to use:** set range with ACE UGL zeroing (or vanilla PageUp / PageDown) and lob the round past the tree line rather than at a point target. Some rounds use stock props as placeholder models. The rearma QLU-11 fires 35 mm DFZ-13x copies at about 0.75x effect.

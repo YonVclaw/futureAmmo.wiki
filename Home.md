@@ -7,8 +7,7 @@
 - **CBA_A3**
 - **ACE3** with **Advanced Ballistics enabled** — otherwise the per-barrel velocity, drag and penetration tables do not apply.
 - Arma 3 2.14+
-- Optional: ACRE2 / TFAR / Drongo EW deepen the relay and jammer rounds.
-- Optional: the weapon mods behind the compat addons (RHS, SPS, JCA, EF, Aegis, Atlas, LOT, E22, MCC, MPP, QAV, VVE, rearma).
+- Optional: weapon, vehicle and comms mods that FA supports. See [Optional Mods](Optional-Mods).
 
 **Start here:** [How to Use](How-to-Use) for picking and employing rounds, [Ballistics](Ballistics) for charts and hold tables, [ACE Settings](ACE-Settings) and [CBA Settings](CBA-Settings) for setup.
 

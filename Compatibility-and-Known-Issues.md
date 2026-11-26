@@ -4,6 +4,8 @@ FA ships 4,090 magazines. They feed weapons through magazine wells, and each com
 
 ## Compat addons
 
+Full detail per mod is on [Optional Mods](Optional-Mods).
+
 | Addon | Parent mod | What it adds |
 | --- | --- | --- |
 | `sps` | SPS weapons (HK416 and others) | FA small-arms mags in SPS wells, incl. AXMC .308 / .338 |
@@ -33,7 +35,7 @@ FA ships 4,090 magazines. They feed weapons through magazine wells, and each com
 - **35 mm AHEAD bursting at the muzzle** (reported on the Bardelas): vehicle airburst rounds burst right outside the barrel when infantry or turned-out crew were within ~17 m of the gun. Fixed with a 50 m arming distance and crew exclusion; pending release.
 - The PAB fuze is a per-frame approximation; small, fast drones can slip past. Raise the trigger radius multiplier if needed.
 - Launcher IR seekers use the Titan lock system and cannot filter manned aircraft; tiny drones may not lock.
-- Some 40 mm support rounds use stock props as models. Relay and jammer RF effects are abstract unless ACRE2, TFAR or Drongo EW is loaded.
+- Some 40 mm support rounds use stock props as models. ACRE2, TFAR and Drongo EW are detected but not yet integrated: the relay places an object only, and the jammer affects enemy drone AI only.
 - 50 mm HEAB / APFSDS are built but dormant: no 50 mm platform exists in the modset.
 - Autocannon and tank values marked CALIBRATE in config are interim anchors, not final.
 - Naming clash: Mk331 is both the 6.5 caseless AP and the 6.5x43 EPR.

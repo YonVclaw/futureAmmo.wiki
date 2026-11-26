@@ -18,4 +18,5 @@
 - [ACE Settings](ACE-Settings)
 - [CBA Settings](CBA-Settings)
 - [Mechanics](Mechanics)
+- [Optional Mods](Optional-Mods)
 - [Compatibility and Known Issues](Compatibility-and-Known-Issues)
